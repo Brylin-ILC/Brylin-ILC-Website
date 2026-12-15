@@ -9,8 +9,6 @@ BASE="https://brylin.co.za/wp-content/uploads"
 mkdir -p assets/images assets/docs
 
 IMAGES=(
-  2022/10/BrylinLogo.png
-  2022/10/Elliot-Academy-Logo-optimized.jpg
   2022/10/brylin-backgrounf1.jpg
   2022/10/brylin-background2.jpg
   2022/10/brylin-background7.jpg

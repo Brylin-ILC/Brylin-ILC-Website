@@ -70,7 +70,7 @@ p { margin: 0 0 1em; }
 }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; height: 100%; }
 .brand { display: flex; align-items: center; gap: 18px; text-decoration: none; color: var(--white); }
-.brand img { height: 56px; width: auto; }
+.brand img { height: 54px; width: auto; }
 .brand span { font-family: var(--font-head); font-weight: 500; font-size: 1.3rem; letter-spacing: 6px; }
 
 .nav ul { list-style: none; display: flex; margin: 0; padding: 0; height: var(--head); }
@@ -293,7 +293,7 @@ h3.sub { font-size: 1.1rem; color: var(--ink); margin-top: 1.2em; }
 .icon-li { display: flex; gap: 10px; align-items: flex-start; }
 .icon-li svg { flex: none; width: 16px; height: 16px; color: var(--yellow); margin-top: 3px; }
 .division { text-align: center; }
-.division img { width: 90px; margin: 0 auto 12px; border-radius: 6px; }
+.division img { width: 110px; margin: 0 auto 12px; background: var(--white); padding: 10px; border-radius: 12px; }
 .copyright { background: var(--yellow); color: var(--navy); text-align: center; padding: 14px 20px; font-size: .9rem; }
 @media (max-width: 960px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
