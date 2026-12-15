@@ -1,0 +1,20 @@
+# One-off: copies images and PDFs from the old WordPress site into this repo.
+# Run it from GitHub: Actions tab > "Fetch assets from old site" > Run workflow.
+# Must run while the old site is still online (before the domain is switched).
+name: Fetch assets from old site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/fetch-assets.sh
+      - name: Commit files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || git commit -m "Add images and documents from old site"
+          git push
